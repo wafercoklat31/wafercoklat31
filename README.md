@@ -1,5 +1,5 @@
 
-# Hi, I'm Wafer Coklat 👋
+# Hi, I'm Kencana 👋
 
 ### Competitive Programming Enthusiast
 
