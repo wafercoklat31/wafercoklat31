@@ -41,9 +41,7 @@ I enjoy tackling challenging problems, developing logical thinking, and continuo
     </td>
     <td width="50%" align="center" valign="middle">
       <h3>Meanwhile...</h3>
-      <a href="https://imgflip.com/gif/b83sbh">
-        <img src="https://i.imgflip.com/b83sbh.gif" width="100%" />
-      </a>
+      <img src="./assets/frieren.gif" width="100%" alt="Frieren casting" />
     </td>
   </tr>
 </table>
